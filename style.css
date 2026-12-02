@@ -1,0 +1,138 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #E6F0F2;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 25px;
+}
+
+
+.card {
+    background: #FFFFFF;
+    width: 400px;
+    padding: 0;
+    border-radius: 22px;
+    overflow: hidden;
+    border: 1px solid #D9CBEA;
+    box-shadow: 0 10px 30px rgba(81, 65, 109, 0.15);
+}
+
+
+.header {
+    background: #78649B;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.header h1 {
+    font-size: 23px;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.header p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 10px;
+    color: #F0EAF8;
+}
+
+
+.profile {
+    text-align: center;
+    padding: 25px 25px 15px;
+}
+
+.profile img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 5px solid #D9CBEA;
+    padding: 3px;
+    background: white;
+}
+
+.profile h2 {
+    color: #51416D;
+    font-size: 25px;
+    margin: 15px 0 5px;
+}
+
+.profile h4 {
+    color: #9984B5;
+    font-size: 13px;
+    margin: 5px 0 12px;
+}
+
+.intro {
+    color: #77717F;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+.details {
+    background: #F4F0FA;
+    margin: 10px 22px;
+    padding: 18px;
+    border-radius: 13px;
+    border-left: 4px solid #9984B5;
+}
+
+.details h3 {
+    color: #51416D;
+    font-size: 15px;
+    margin-top: 0;
+    letter-spacing: 1px;
+}
+
+.details p {
+    color: #625A6C;
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+
+.contact {
+    background: #78649B;
+    color: white;
+    margin: 15px 22px;
+    padding: 18px;
+    border-radius: 13px;
+}
+
+.contact h3 {
+    color: white;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.contact p {
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+
+.footer {
+    text-align: center;
+    padding: 10px 15px 18px;
+    color: #9984B5;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.footer p {
+    margin: 6px;
+}
